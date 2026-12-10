@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xiaohongshu-content-kit"
+version = "1.0.0"
+description = "Offline Xiaohongshu note drafting toolkit: title scoring, sensitive-word scanning, structure building, hashtags, readability and 7-day planning. No scraping, no login, no automation."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "shaodi2026" }]
+keywords = ["xiaohongshu", "content", "title-scoring", "sensitive-words", "offline"]
+dependencies = []
+
+[project.scripts]
+xhs-kit = "xiaohongshu_content_kit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
